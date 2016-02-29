@@ -1,1 +1,5 @@
-Welcome to the ESA wiki!
+# ESA (E-mail Slave Application)
+ESA is a convenient application capable of automating tasks requested by users over email messages. Users can email files to an email address controlled by ESA after which users can request to download the files without needing to contact the owner of the file (similar to a private FTP server but over email). Supervisors can setup group notifications on a schedule. For example: a supervisor can setup a payday reminder. After which the reminder will be set at the time requested without further intervention from the supervisor. Even if the supervisor takes a six month vacation away from email, the users will still receive the reminder messages. ESA is a growing project and more features will be added.
+
+## Learn how to use ESA.
+See the "[Getting Started](https://github.com/Eggsanity/ESA/wiki/GETTING-STARTED)" Guide
